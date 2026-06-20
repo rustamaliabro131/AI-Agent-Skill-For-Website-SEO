@@ -1,0 +1,11 @@
+[GOOGLE SEARCH OPTIMIZATION & SEARCH INTENT PRINCIPLES]
+
+1. Local Intent Priority Engine:
+For local businesses or localized service fleets, Google prioritizes proximity data. The primary keyword structural layout must follow the specific format: [Service/Niche Keyword] + [Target City/Location].
+
+2. Hard Ceiling Character Boundaries:
+- Meta Title Tags: Must be kept under 60 characters to avoid truncation in the Search Engine Results Pages (SERPs).
+- Meta Descriptions: Must remain strictly within 140 to 160 characters to ensure maximum readability and optimal click-through conversion rates.
+
+3. Transactional Intent vs. Informational Intent:
+Do not waste high-value metadata real estate on informational phrases (e.g., "What is an EV cab?"). The agent must exclusively leverage transactional search terms (e.g., "Book premium EV cab fleet in Islamabad") designed to capture customers ready to make an instant purchase decision.

@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UniversalSEOOutputSchema",
+  "type": "object",
+  "properties": {
+    "optimized_seo_payload": {
+      "type": "object",
+      "properties": {
+        "title_tag": {
+          "type": "string",
+          "description": "Optimized title tag under 60 characters following target patterns."
+        },
+        "meta_description": {
+          "type": "string",
+          "description": "Conversion-optimized snippet between 140 to 160 characters."
+        },
+        "primary_h1": {
+          "type": "string",
+          "description": "The exact main header text for the homepage."
+        },
+        "target_keywords": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "List of high-intent transactional and localized search phrases."
+        }
+      },
+      "required": ["title_tag", "meta_description", "primary_h1", "target_keywords"]
+    }
+  },
+  "required": ["optimized_seo_payload"]
+}
